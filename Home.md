@@ -19,3 +19,7 @@ Remote control-5$
 LED & Wires -1$
 
 TOTAL COSTS: 29$
+
+**Reference:**
+
+https://randomnerdtutorials.com/arduino-ir-remote-control/
